@@ -1,2 +1,2 @@
 # Web-Class-Activities
-Repository that contains web code activities for the technology class for high school students.
+Repository that contains web code activities for technology class for high school students.
